@@ -1,0 +1,4 @@
+[
+ {"id":"C001","name":"Coach One","student_ids":["ST001","ST002","ST003"]},
+ {"id":"C002","name":"Coach Two","student_ids":["ST004"]}
+]

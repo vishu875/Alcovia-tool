@@ -1,0 +1,5 @@
+[
+ {"id":"P001","name":"Neha Mehta","student_ids":["ST001","ST002"]},
+ {"id":"P002","name":"Raj Rao","student_ids":["ST003"]},
+ {"id":"P003","name":"Anita Iyer","student_ids":["ST005"]}
+]

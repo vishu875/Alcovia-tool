@@ -1,0 +1,4 @@
+[
+ {"student_id":"ST001","goals":[{"title":"Learn Python","milestones":[{"name":"Loops","status":"done"},{"name":"Functions","status":"pending"}]}],"coach_private_note":"slow starter"},
+ {"student_id":"ST003","goals":[]}
+]

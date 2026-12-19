@@ -1,0 +1,10 @@
+[
+ {"id":"S1","student_id":"ST001","coach_id":"C001","datetime":"2026-12-21T16:00:00+05:30","status":"scheduled","notes":"Intro","internal_notes":"parent is difficult"},
+ {"id":"S2","student_id":"ST001","coach_id":"C001","datetime":"2026-12-10T16:00:00+05:30","status":"completed","notes":"Went well"},
+ {"id":"S3","student_id":"ST001","coach_id":"C001","datetime":"2026-12-28T16:00:00+05:30","status":"cancelled"},
+ {"id":"S4","student_id":"ST001","datetime":"TBD","status":"scheduled"},
+ {"id":"S5","student_id":"ST003","coach_id":"C001","datetime":"2026-12-22T17:00:00+05:30","status":"scheduled"},
+ {"id":"S6","student_id":"ST004","coach_id":"C002","datetime":"2026-12-23T11:00:00+05:30","status":"scheduled"},
+ {"id":"S7","student_id":"ST002","coach_id":"C001","datetime":"2026-12-15T11:00:00+05:30","status":"scheduled"},
+ {"id":"S8","student_id":"ST002","coach_id":"C001","datetime":"2026-12-24T12:00:00+05:30","status":"scheduled"}
+]

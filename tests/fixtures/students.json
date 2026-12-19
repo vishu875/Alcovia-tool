@@ -1,0 +1,8 @@
+[
+ {"id":"ST001","name":"Aarav Mehta","grade":9,"parent_ids":["P001"],"coach_id":"C001","parent_phone":"999"},
+ {"id":"ST002","name":"Diya Mehta","grade":10,"parent_ids":["P001"],"coach_id":"C001"},
+ {"id":"ST003","name":"Kabir Rao","grade":8,"parent_ids":["P002"],"coach_id":"C001"},
+ {"id":"ST004","name":"Aarav Singh","grade":11,"parent_ids":["P002"],"coach_id":"C002"},
+ {"id":"ST005","name":"Meera Iyer","grade":12,"parent_ids":["P003"]},
+ {"id":"ST001","name":"DUPLICATE Aarav","grade":1,"parent_ids":["P999"],"coach_id":"C002"}
+]

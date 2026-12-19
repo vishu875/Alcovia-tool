@@ -1,0 +1,7 @@
+[
+ {"student_id":"ST001","date":"2026-11-01","entry":"Started"},
+ {"student_id":"ST001","date":"15/11/2026","entry":"Day-first date"},
+ {"student_id":"ST001","date":"2026-12-01","entry":"Later"},
+ {"student_id":"ST001","date":"someday","entry":"Undated"},
+ {"student_id":"ST003","date":"2026-12-02","entry":"Other kid"}
+]
